@@ -1,0 +1,175 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-image: url(https://bloximages.chicago2.vip.townnews.com/midcoastvillager.com/content/tncms/assets/v3/editorial/0/a0/0a068eb4-0038-11f0-924c-5f06d42773a3/67d32241771b8.image.png);
+    background-size:cover;
+    background-attachment: fixed; 
+}
+
+.container h1{
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    padding: 20px;
+    z-index: -1;
+}
+
+.container2 h1{
+    text-align: center;
+    margin: 0;
+    padding: 5px;
+    text-shadow: 2px 3px darkgray;
+}
+
+
+
+.container2{
+    position: relative;
+    background-color: #F0EFE7;
+    border: 1px solid black;
+    width: 25vw;
+    min-height: 35vh;
+    height: auto;
+    border-radius: 10px;
+    margin: 10px;
+    margin-top: 70px;
+    margin-left: 70px;
+    padding: 10px;
+    display: inline-block;
+    vertical-align: top;
+    box-shadow: 7px 10px  lightgray;
+    overflow-wrap: break-word;
+    z-index: 1;
+}
+
+.overlay{
+    width: 100vw;
+    height: 100vh;
+    background-color:rgba(250, 247, 247, 0.9);
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    display: none;
+    z-index: 2;
+    
+    
+}
+
+.add-data 
+{
+    width: 30%;
+    height: 50%;
+    border-radius: 10px;
+    background-color: gray;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    border: black solid;
+    justify-items: center;
+    z-index: 2;
+    display: none;
+
+}
+
+form input{
+    display: block;
+    width: 250px;
+    height:30px;
+    background: transparent;
+    color: white;
+    border: none;
+    box-sizing: border-box;
+    font-size: xx-large;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-bottom: solid white 3px;
+    margin-top: 30px;
+}
+
+form textarea{
+    display: block;
+    width: 100%;
+    height: 100px;
+    background: transparent;
+    border: none;
+    border-bottom: solid white 3px;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-top: 60px;
+
+}
+
+form #add-btn{
+    padding: 15px;
+    margin: 10px;
+    background-color: green;
+    border-radius: 10px;
+    color: white;
+    font-size: large;
+    justify-content: center;
+    display: inline-block;
+    border: none;
+    box-shadow: 3px 3px darkgrey;
+    text-shadow: 2px 2px darkgrey;
+}
+
+form #cnl-btn{
+    padding: 15px;
+    margin: 10px;
+    background-color: red;
+    border-radius: 10px;
+    color: white;
+    font-size: large;
+    justify-content: center;
+    display: inline-block;
+    border: none;
+    box-shadow: 3px 3px darkgrey;
+    text-shadow: 2px 2px darkgrey;
+}
+
+#plus{
+    font-size: 60px;
+    position: fixed;
+    right: 40px;
+    color: #fd1234;
+    background-color: whitesmoke;
+    bottom: 30px;
+    border-radius: 100%;
+    padding-left: 20px;padding-bottom: 10px;padding-right: 20px;padding-top: 10px;
+    z-index: 2;
+    border: none;
+    box-shadow: 3px 3px darkgrey;
+    text-shadow: 2px 2px darkgrey;
+    
+}
+
+.container2 button{
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    padding: 10px;
+    margin: 15px;
+    background-color: #fd1234;
+    border-radius: 10px;
+    color: whitesmoke;
+    font-size: large;
+    justify-content: center;
+    display: inline-block;
+    box-shadow: 3px 3px darkgrey;
+    text-shadow: 2px 2px darkgrey;
+}
+
+form textarea::placeholder{
+    color: white;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator{
+    filter: invert(1);
+    cursor: pointer;
+    transform: scale(1.5);
+}
+
